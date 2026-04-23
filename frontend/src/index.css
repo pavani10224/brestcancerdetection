@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #17313a;
+  background:
+    radial-gradient(circle at top left, rgba(73, 181, 174, 0.18), transparent 28%),
+    radial-gradient(circle at top right, rgba(29, 120, 127, 0.14), transparent 24%),
+    linear-gradient(180deg, #f6fcfc 0%, #eef6f7 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(18px);
+}
